@@ -1,0 +1,63 @@
+body {
+    background-color: ghostwhite;
+}
+h1{
+  color: deeppink;
+  border-style: double;
+  text-shadow: blueviolet 5px 5px 5px;
+  transform: skew(-30deg);
+}
+p{
+    color: black;
+}
+#box1{
+  height: 447px;
+  width: 1600px;
+  background: linear-gradient(to right, #6ce0d5, #d96ce0);
+  animation-play-state: running;
+  animation:sliding;
+  animation-duration: 5s;
+  animation-iteration-count: 1
+}
+@keyframes sliding{
+  from{margin-left: 100%}
+  to{margin-left: 0%}
+}
+#p1{
+    border-style: outset;
+    border-color: mistyrose;
+    color: black;
+  display: inline-block;
+  margin-right: auto;
+}
+.results{
+  display: flex;
+}
+.hexagramBox {
+  width: 50%;
+  box-sizing:border-box;
+}
+.coinThrows {
+  width: 50%;
+  box-sizing: border-box;
+}
+.hexagramBox {
+  font-size: 28px;
+}
+#old+New {
+  display: flex;
+}
+#leftOld {
+  width: 25%;
+  box-sizing: border-box;
+}
+#rightNew {
+  width: 25%;
+  box-sizing: border-box;
+}
+.hexLines {
+display: inline-block;
+  transform: scaleX(4);
+  transform-origin: left;
+  letter-spacing: 0px;
+}

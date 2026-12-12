@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>divination</title>
+</head>
+<link rel="stylesheet" href="colorspinky.css">
+<a href="index.html" title="home">
+  <h1><i>Submitted Transience</i></h1>
+</a>
+<body>
+<h2 style="color: goldenrod">VIRTUAL I CHING DIVINATION</h2>
+<br>
+<p>
+  The I Ching is an ancient Chinese text used for divination that utilizes Cleromancy (entropy to reveal divine interest).
+  This program utilizes the math.random function in javascript in order to generate coin flips. The math.random function is pseudorandom
+  as computers cannot generate 'true entropy' and one might be skeptical the guidance this program provides. But, a tenant of the philosophy
+  of the I Ching is that change is not random but cyclical and follows rules. During the Shang dynasty, diviners applied hot metal to Turtle
+  Shells until cracks formed upon the oracle bones, and interpreted the patterns these cracks made. We use the tools we have on hand to
+  understand ourselves better.
+</p>
+<p>
+  The three coin method, which this program emulates, involves flipping three coins six times. Heads is assigned the value of three and tails
+  is assigned the value of two. So each round a number between 6 and 9 is acquired and corresponds to a line in a hexagram. 6 or three tails
+  means old yin, or yin changing into yang. 7 or two tails and one heads means young yang, unchanging. 8 or two heads and one tails means
+  young yin, unchanging. 9 or three heads means old yang, or yang changing into yin. Six of these lines forms a hexagram.
+</p>
+<label>enter intention/question:</label>
+<br>
+<textarea id="intentionInput" rows="4" cols="60"></textarea>
+<br>
+<button id="subButton">submit</button>
+<br>
+<br>
+<div class="results">
+  <div class="coinThrows">
+  <label>COIN THROWS:</label>
+  <div id="coinImages">
+  </div>
+  </div>
+<div class="hexagramBox">
+  <label>YOUR HEXAGRAM:</label>
+<div id="hexagram">
+  <label id="hex5"></label>
+  <br>
+  <label id="hex4"></label>
+  <br>
+  <label id="hex3"></label>
+  <br>
+  <label id="hex2"></label>
+  <br>
+  <label id="hex1"></label>
+  <br>
+  <label id="hex0"></label>
+</div>
+  <br>
+  <div id="old+New">
+    <div id="leftOld">
+    <label>the old:</label>
+    <div id="oldHexagram">
+      <label id="oldTitle"></label>
+      <br>
+      <label id="oldHex5" class="hexLines"></label>
+      <br>
+      <label id="oldHex4" class="hexLines"></label>
+      <br>
+      <label id="oldHex3" class="hexLines"></label>
+      <br>
+      <label id="oldHex2" class="hexLines"></label>
+      <br>
+      <label id="oldHex1" class="hexLines"></label>
+      <br>
+      <label id="oldHex0" class="hexLines"></label>
+      <br>
+    </div>
+    </div>
+    <div id="rightNew">
+    <label>the new:</label>
+    <div id="newHexagram">
+      <label id="newTitle"></label>
+      <br>
+      <label id="newHex5" class="hexLines"></label>
+      <br>
+      <label id="newHex4" class="hexLines"></label>
+      <br>
+      <label id="newHex3" class="hexLines"></label>
+      <br>
+      <label id="newHex2" class="hexLines"></label>
+      <br>
+      <label id="newHex1" class="hexLines"></label>
+      <br>
+      <label id="newHex0" class="hexLines"></label>
+      <br>
+    </div>
+    </div>
+  </div>
+</div>
+  </div>
+<script src="coindivinationpage.js"></script>
+</body>
+</html>
