@@ -24,6 +24,7 @@ const oldTitle = document.getElementById("oldTitle");
 const newTitle = document.getElementById("newTitle");
 const coinImages = document.getElementById("coinImages");
 const images = [];
+const divinationStatement = document.getElementById("divinationStatement")
 document.getElementById("subButton").onclick = function() {
   console.log(`your intention/question is: ${intention}`);
   let coinCasts = [0, 0, 0, 0, 0, 0];
@@ -257,5 +258,5 @@ document.getElementById("subButton").onclick = function() {
     newHex3.textContent = newHex[3];
     newHex4.textContent = newHex[4];
     newHex5.textContent = newHex[5];
-
+    divinationStatement.textContent = "Quite auspicious... or is it? Consult an I Ching for more";
 }
